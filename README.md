@@ -35,7 +35,7 @@ The contract follows a strict validation pipeline for every purchase:
 1. **Clone the Repository:**
 
 ```bash
-git clone [https://github.com/Alexka-Dev/DeFi_Presale.git](https://github.com/your-username/presale-smart-contract.git)
+git clone [https://github.com/Alexka-Dev/DeFi_Presale.git](https://github.com/Alexka-Dev/DeFi_Presale.git)
 cd presale
 ```
 
